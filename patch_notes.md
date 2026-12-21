@@ -1,3 +1,16 @@
+## CZT Mod Manager: v3.1.1.0
+
+- Published: 2026-12-21
+- Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.1.0
+
+- UI Changes & Updates:
+  - rebuilt the load-order, loadout, and backup menus. 
+  - added the ability to rebind hotkeys in the custom settings menu.
+  - added a font scale slider.
+  - full screen compatibility.
+  - persistent sort filters on manage mods tab.
+  - manage mods tab 'grid view' will now fill available space correctyl when resizing the window.
+
 ## CZT Mod Manager v3.1.0.02
 - Published: 2026-07-13
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.0.02
@@ -8,7 +21,7 @@
   - the manager is in a good place right now (especially after all the bug fixing over the past week)
   - i hope this tool can continue to be useful to others in the future. 
   - thank you to everyone that stuck around and provided feedback over the past year or so.
-  - anyways, yeah, that's a wrap on CZT Mod Manager.
+  ~- anyways, yeah, that's a wrap on CZT Mod Manager.~
 
 - btw, mod creators, if you check the main github page, i included docs on how to make plugins for CZT.
 
