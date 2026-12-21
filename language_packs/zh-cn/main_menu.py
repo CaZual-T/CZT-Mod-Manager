@@ -40,7 +40,7 @@ TIP_BTN_UPDATE_CZT = (
     "点击此处打开 CZT 模组管理器使用指南。\n\n"
     "[快捷键]\n"
     "- 按下 SHIFT + H 显示可用快捷键。\n"
-    "- 按下 F2 打开加载顺序菜单。"
+    "- 按下 F3 打开加载顺序菜单。"
 )
 
 # Main tab labels
@@ -649,5 +649,33 @@ UNITY_DESC = (
     "的概念。"
 )
 
+# ===== Custom Settings: hotkeys / window size =====
+CS_BTN_HOTKEYS = "快捷键..."
+CS_TIP_HOTKEYS = "更改 CZT 的键盘快捷键。"
+HK_DIALOG_TITLE = "快捷键"
+HK_DIALOG_INTRO = "点击一个输入框并按下新的组合键。使用“清除”可关闭某个快捷键。点击“完成”，然后在自定义设置中点击“保存”以应用更改。"
+HK_RESET_ONE = "恢复默认（{key}）"
+HK_CLEAR = "清除"
+HK_RESET_ALL = "全部恢复默认"
+HK_CANCEL = "取消"
+HK_CONFLICT = "{key} 被多个操作使用：{actions}。请为每个操作设置不同的按键。"
+CS_LBL_WINDOW_SIZE = "{key} 窗口大小："
+CS_TIP_WINDOW_SIZE = "{key} 将主窗口调整到的宽 x 高（像素）。默认：{w} x {h}。"
+CS_BTN_USE_CURRENT = "使用当前"
+CS_TIP_USE_CURRENT = "将主窗口当前大小设为自定义默认值。"
+CS_BTN_RESET_WINDOW_SIZE = "重置"
+CS_TIP_RESET_WINDOW_SIZE = "恢复为默认窗口大小。"
 
-
+# ===== Custom Settings: font scale =====
+CS_GRP_FONT_SCALE = "字体缩放"
+CS_TIP_FONT_SCALE = "放大 CZT 中的所有文字（100% - 200%）。按钮和输入框会随之放大。"
+CS_LBL_FONT_SCALE_RESTART = "重启 CZT 以应用新的大小。"
+CS_LBL_FONT_SCALE_ACTIVE = "当前正在使用此大小。"
+CS_LBL_FONT_SCALE_WARNING = "缩放超过 {limit}% 可能会导致显示错误。"
+HK_DONE = "完成"
+CS_SUMMARY_HOTKEYS_DEFAULT = "默认按键"
+CS_SUMMARY_WINDOW_SIZE = "F10 窗口大小"
+CS_SUMMARY_HOTKEYS = "快捷键"
+CS_SUMMARY_LANGUAGE = "语言"
+CS_SUMMARY_ON = "开"
+CS_SUMMARY_OFF = "关"

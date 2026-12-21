@@ -4,7 +4,7 @@
 TIP_SELECT_ALL          = "Выбрать все моды"
 TIP_TOGGLE_ALL          = "Включить/Выключить все моды"
 TIP_QUICK_SAVE          = "Сохранить включенные моды как лоадаут"
-TIP_RESTORE_BACKUP      = "Восстановить из списка резервных копий"
+TIP_RESTORE_BACKUP      = "Создание резервных копий и управление ими"
 TIP_SCAN_UPDATES        = "Проверить все моды на обновления"
 TIP_BROWSE_NEXUS        = "Открыть Nexus Mods для этой игры"
 TIP_DOWNLOAD_SELECTED   = "Скачать выбранные моды (Shift+D)"
@@ -176,3 +176,7 @@ CB_THUMBNAIL                = "Миниатюра / Изображение"
 CB_INSTALL_DATE             = "Дата установки"
 CB_LOCAL_VERSION            = "Локальная версия (для модов стиля data2.pak, data3.pak и т.д.)"
 BTN_APPLY                   = "Применить"
+
+# ===== Sort/Filter: persistent filter =====
+SORT_REMEMBER_CHOICE = "Постоянный фильтр"
+TIP_SORT_REMEMBER_CHOICE = "Сохранять последний выбор сортировки/фильтра даже после закрытия приложения."

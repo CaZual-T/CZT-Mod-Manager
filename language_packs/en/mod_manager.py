@@ -4,7 +4,7 @@
 TIP_SELECT_ALL          = "Select all mods"
 TIP_TOGGLE_ALL          = "Enable/Disable all mods"
 TIP_QUICK_SAVE          = "Save enabled mods as a loadout"
-TIP_RESTORE_BACKUP      = "Restore from backup list"
+TIP_RESTORE_BACKUP      = "Create and manage backups"
 TIP_SCAN_UPDATES        = "Check all mods for updates"
 TIP_BROWSE_NEXUS        = "Browse Nexus Mods for this game"
 TIP_DOWNLOAD_SELECTED   = "Download selected mods (Shift+D)"
@@ -176,3 +176,7 @@ CB_THUMBNAIL                = "Thumbnail / Image"
 CB_INSTALL_DATE             = "Install Date"
 CB_LOCAL_VERSION            = "Local Version (for data2.pak, data3.pak etc style mods)"
 BTN_APPLY                   = "Apply"
+
+# ===== Sort/Filter: persistent filter =====
+SORT_REMEMBER_CHOICE = "Persistent Filter"
+TIP_SORT_REMEMBER_CHOICE = "Keep your last sort/filter choice, even after closing the app."

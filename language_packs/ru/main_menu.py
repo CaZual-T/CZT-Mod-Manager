@@ -40,7 +40,7 @@ TIP_BTN_UPDATE_CZT = (
     "Нажмите здесь, чтобы открыть инструкции CZT Mod Manager.\n\n"
     "[ГОРЯЧИЕ КЛАВИШИ]\n"
     "- Нажмите SHIFT + H, чтобы показать доступные горячие клавиши.\n"
-    "- Нажмите F2, чтобы открыть меню порядка загрузки."
+    "- Нажмите F3, чтобы открыть меню порядка загрузки."
 )
 
 # Подписи главной вкладки
@@ -649,5 +649,33 @@ UNITY_DESC = (
     "папки Content."
 )
 
+# ===== Custom Settings: hotkeys / window size =====
+CS_BTN_HOTKEYS = "Горячие клавиши..."
+CS_TIP_HOTKEYS = "Изменить сочетания клавиш CZT."
+HK_DIALOG_TITLE = "Горячие клавиши"
+HK_DIALOG_INTRO = "Нажмите на поле и введите новое сочетание клавиш. «Очистить» отключает клавишу. Нажмите «Готово», затем «Сохранить» в пользовательских настройках, чтобы применить изменения."
+HK_RESET_ONE = "Сбросить на стандартное ({key})"
+HK_CLEAR = "Очистить"
+HK_RESET_ALL = "Сбросить всё"
+HK_CANCEL = "Отмена"
+HK_CONFLICT = "{key} назначена нескольким действиям: {actions}. Назначьте каждому действию свою клавишу."
+CS_LBL_WINDOW_SIZE = "Размер окна ({key}):"
+CS_TIP_WINDOW_SIZE = "Ширина x высота (px), до которых {key} изменяет главное окно. По умолчанию: {w} x {h}."
+CS_BTN_USE_CURRENT = "Текущий"
+CS_TIP_USE_CURRENT = "Сделать текущий размер главного окна пользовательским размером по умолчанию."
+CS_BTN_RESET_WINDOW_SIZE = "Сбросить"
+CS_TIP_RESET_WINDOW_SIZE = "Вернуть размер окна по умолчанию."
 
-
+# ===== Custom Settings: font scale =====
+CS_GRP_FONT_SCALE = "Масштаб шрифта"
+CS_TIP_FONT_SCALE = "Увеличить весь текст в CZT (100% - 200%). Кнопки и поля увеличиваются вместе с ним."
+CS_LBL_FONT_SCALE_RESTART = "Перезапустите CZT, чтобы применить новый размер."
+CS_LBL_FONT_SCALE_ACTIVE = "Этот размер используется."
+CS_LBL_FONT_SCALE_WARNING = "Масштаб выше {limit}% может вызвать визуальные ошибки."
+HK_DONE = "Готово"
+CS_SUMMARY_HOTKEYS_DEFAULT = "стандартные клавиши"
+CS_SUMMARY_WINDOW_SIZE = "Размер окна (F10)"
+CS_SUMMARY_HOTKEYS = "Горячие клавиши"
+CS_SUMMARY_LANGUAGE = "Язык"
+CS_SUMMARY_ON = "Вкл"
+CS_SUMMARY_OFF = "Выкл"

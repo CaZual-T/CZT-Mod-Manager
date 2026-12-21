@@ -40,7 +40,7 @@ TIP_BTN_UPDATE_CZT = (
     "Haz clic para abrir las instrucciones de CZT Mod Manager.\n\n"
     "[ATAJOS]\n"
     "- Presiona SHIFT + H para mostrar los atajos disponibles.\n"
-    "- Presiona F2 para abrir el menu de orden de carga."
+    "- Presiona F3 para abrir el menu de orden de carga."
 )
 
 # Etiquetas de la pestaña principal
@@ -649,5 +649,33 @@ UNITY_DESC = (
     "carpeta Content."
 )
 
+# ===== Custom Settings: hotkeys / window size =====
+CS_BTN_HOTKEYS = "Atajos..."
+CS_TIP_HOTKEYS = "Cambiar los atajos de teclado de CZT."
+HK_DIALOG_TITLE = "Atajos"
+HK_DIALOG_INTRO = "Haz clic en un cuadro y presiona la nueva combinación de teclas. Usa Borrar para desactivar un atajo. Haz clic en Listo y luego en Guardar en Ajustes personalizados para aplicar los cambios."
+HK_RESET_ONE = "Restablecer al predeterminado ({key})"
+HK_CLEAR = "Borrar"
+HK_RESET_ALL = "Restablecer todo"
+HK_CANCEL = "Cancelar"
+HK_CONFLICT = "{key} está asignado a más de una acción: {actions}. Da a cada acción su propia tecla."
+CS_LBL_WINDOW_SIZE = "Tamaño de ventana ({key}):"
+CS_TIP_WINDOW_SIZE = "Ancho x alto (px) al que {key} cambia la ventana principal. Predeterminado: {w} x {h}."
+CS_BTN_USE_CURRENT = "Usar actual"
+CS_TIP_USE_CURRENT = "Usar el tamaño actual de la ventana principal como predeterminado personalizado."
+CS_BTN_RESET_WINDOW_SIZE = "Restablecer"
+CS_TIP_RESET_WINDOW_SIZE = "Volver al tamaño de ventana predeterminado."
 
-
+# ===== Custom Settings: font scale =====
+CS_GRP_FONT_SCALE = "Escala de fuente"
+CS_TIP_FONT_SCALE = "Agranda todo el texto de CZT (100% - 200%). Los botones y casillas crecen con él."
+CS_LBL_FONT_SCALE_RESTART = "Reinicia CZT para aplicar el nuevo tamaño."
+CS_LBL_FONT_SCALE_ACTIVE = "Este tamaño está en uso."
+CS_LBL_FONT_SCALE_WARNING = "Un escalado superior al {limit}% puede causar errores visuales."
+HK_DONE = "Listo"
+CS_SUMMARY_HOTKEYS_DEFAULT = "teclas predeterminadas"
+CS_SUMMARY_WINDOW_SIZE = "Tamaño de ventana (F10)"
+CS_SUMMARY_HOTKEYS = "Atajos"
+CS_SUMMARY_LANGUAGE = "Idioma"
+CS_SUMMARY_ON = "Activado"
+CS_SUMMARY_OFF = "Desactivado"

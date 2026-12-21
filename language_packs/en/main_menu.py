@@ -40,7 +40,7 @@ TIP_BTN_UPDATE_CZT = (
     "Click this to open the CZT Mod Manager instructions.\n\n"
     "[HOTKEYS]\n"
     "- Press SHIFT + H to show available hotkeys.\n"
-    "- Press F2 to open the Load Order menu."
+    "- Press F3 to open the Load Order menu."
 )
 
 # Main tab labels
@@ -648,5 +648,33 @@ UNITY_DESC = (
     "concept."
 )
 
+# ===== Custom Settings: hotkeys / window size =====
+CS_BTN_HOTKEYS = "Hotkeys..."
+CS_TIP_HOTKEYS = "Change CZT's keyboard shortcuts."
+HK_DIALOG_TITLE = "Hotkeys"
+HK_DIALOG_INTRO = "Click a box and press the new key combination. Use Clear to turn a hotkey off. Click Done, then Save in Custom Settings to apply your changes."
+HK_RESET_ONE = "Reset to default ({key})"
+HK_CLEAR = "Clear"
+HK_RESET_ALL = "Reset all to defaults"
+HK_CANCEL = "Cancel"
+HK_CONFLICT = "{key} is used by more than one action: {actions}. Give each action its own key."
+CS_LBL_WINDOW_SIZE = "{key} window size:"
+CS_TIP_WINDOW_SIZE = "Width x height (px) that {key} resizes the main window to. Default: {w} x {h}."
+CS_BTN_USE_CURRENT = "Use current"
+CS_TIP_USE_CURRENT = "Set current main window size as custom default."
+CS_BTN_RESET_WINDOW_SIZE = "Reset"
+CS_TIP_RESET_WINDOW_SIZE = "Revert to default window size."
 
-
+# ===== Custom Settings: font scale =====
+CS_GRP_FONT_SCALE = "Font Scale"
+CS_TIP_FONT_SCALE = "Make all text in CZT larger (100% - 200%). Buttons and boxes grow with it."
+CS_LBL_FONT_SCALE_RESTART = "Restart CZT to apply the new size."
+CS_LBL_FONT_SCALE_ACTIVE = "This size is in use."
+CS_LBL_FONT_SCALE_WARNING = "Scaling above {limit}% may cause visual errors."
+HK_DONE = "Done"
+CS_SUMMARY_HOTKEYS_DEFAULT = "default keys"
+CS_SUMMARY_WINDOW_SIZE = "F10 window size"
+CS_SUMMARY_HOTKEYS = "Hotkeys"
+CS_SUMMARY_LANGUAGE = "Language"
+CS_SUMMARY_ON = "On"
+CS_SUMMARY_OFF = "Off"

@@ -4,7 +4,7 @@
 TIP_SELECT_ALL          = "全选所有模组"
 TIP_TOGGLE_ALL          = "启用/禁用所有模组"
 TIP_QUICK_SAVE          = "将已启用的模组保存为配置集"
-TIP_RESTORE_BACKUP      = "从备份列表恢复"
+TIP_RESTORE_BACKUP      = "创建和管理备份"
 TIP_SCAN_UPDATES        = "检查所有模组的更新"
 TIP_BROWSE_NEXUS        = "浏览该游戏的Nexus Mods模组库"
 TIP_DOWNLOAD_SELECTED   = "下载选中的模组（Shift+D）"
@@ -176,3 +176,7 @@ CB_THUMBNAIL                = "缩略图/图片"
 CB_INSTALL_DATE             = "安装日期"
 CB_LOCAL_VERSION            = "本地版本（适用于data2.pak、data3.pak等格式的模组）"
 BTN_APPLY                   = "应用"
+
+# ===== Sort/Filter: persistent filter =====
+SORT_REMEMBER_CHOICE = "持久筛选"
+TIP_SORT_REMEMBER_CHOICE = "保留你上次的排序/筛选选择，即使关闭应用后也有效。"
