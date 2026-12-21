@@ -14,8 +14,9 @@
 
 ❗CZT Mod Manager is a free program. DO NOT DOWNLOAD OR PURCHASE FROM ANY OTHER SITES.</br>
 
-### Nexus Stats: 177 Endorsements and 13,000 downloads (all listings combined)
-- last update --> 2026.07.13
+### Nexus Stats: 250+ Endorsements and 15,000+ downloads (all nexus listings combined)
+- last update --> 2026.12.21 Note: due to the update, some hotkey keybind may be inconsistent within this guide.
+  - Press SHIFT + H in app to see current keybinds in the log box.
 
 # Features: 
 - ⭐ EZ Setup & Launch: Automatically locates or creates required configuration files.
