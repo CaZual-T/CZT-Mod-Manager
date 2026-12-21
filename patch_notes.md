@@ -10,6 +10,9 @@
   - full screen compatibility.
   - persistent sort filters on manage mods tab.
   - manage mods tab 'grid view' will now fill available space correctyl when resizing the window.
+  - fixed an issue that caused elements such as buttons to get set to a random scale after saving settings.
+  - fixed discord link.
+  - removed paypal donation links. (just do it directly on nexus)
 
 ## CZT Mod Manager v3.1.0.02
 - Published: 2026-07-13
