@@ -1,1 +1,15 @@
+Code	Colour
+// ^1	red
+// ^2	green
+// ^3	yellow
+// ^4	blue
+// ^5	cyan
+// ^6	pink
+// ^7	white
+// ^8	orange
+// ^0	black (invisible on the bar)
+// ^9	back to your Marquee Text Color
+// ^#RRGGBB	any colour, e.g. ^#ff8800
+// ^^	a plain ^ character
+
 Happy holidays! Thank you for using CZT Mods and I hope you had a great 2026! ~ CaZual_T ➡️ Check out the new theme settings in Settings > Themes (top right corner of the window) ➡️ Default ^8hotkeys have been changed! You can view and customize them in Settings > Hotkeys (bottom left of the window)
