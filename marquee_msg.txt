@@ -8,7 +8,7 @@
 // ^7	white
 // ^8	orange
 // ^0	black (invisible on the bar)
-// ^9	back to your Marquee Text Color
+// ^9	back to default, or user defined Marquee Text Color
 // ^#RRGGBB	any colour, e.g. ^#ff8800
 // ^^	a plain ^ character
 
