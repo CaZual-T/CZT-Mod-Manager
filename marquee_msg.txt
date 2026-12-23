@@ -1,4 +1,4 @@
-Code	Color
+// Code	Color
 // ^1	red
 // ^2	green
 // ^3	yellow
