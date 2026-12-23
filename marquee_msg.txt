@@ -12,6 +12,8 @@
 // ^#RRGGBB	any colour, e.g. ^#ff8800
 // ^^	a plain ^ character
 
+Welcome to CZT Mod Manager v3.1.7.1-beta 🧪
+Report bugs to: ^5https://github.com/CaZual-T/CZT-Mod-Manager/issues^9
 🎁🎆 Happy holidays! Thank you for using CZT Mods and I hope you had a great 2026! ~ CaZual_T 
 Check out the ^2new theme settings^9 in Settings > Themes (top right corner of the window) 
 Default ^8hotkeys have been changed!^9 You can view and customize them in Settings > Hotkeys (bottom left of the window)
