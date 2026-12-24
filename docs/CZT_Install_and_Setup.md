@@ -18,33 +18,22 @@ Latest Release: https://github.com/CaZual-T/CZT-Mod-Manager/releases
   <img width="1112" height="155" alt="image" src="https://github.com/user-attachments/assets/3a8b9a2d-300d-465a-be20-2b72bbedb54b" />
 
 - This popup will appear.
-  <img width="841" height="161" alt="image" src="https://github.com/user-attachments/assets/77aeaa09-02cd-4f94-b34c-f350e6bc3dfb" />
-
-  - Click create root.</br>
-    <img width="160" height="167" alt="image" src="https://github.com/user-attachments/assets/f08378bf-7d88-4615-9156-c9d860d37c7c" />
-
-  - Select a Drive:</br>
-    <img width="357" height="199" alt="image" src="https://github.com/user-attachments/assets/e7092185-1c80-4f53-94f0-82ae1dd5a78e" />
-
-  - This is where your config and mod files will be stored. 'SelectedDrive:\CZT Mod Manager\' </br>
+  <img width="839" height="609" alt="image" src="https://github.com/user-attachments/assets/8dedded2-1525-4b97-82ce-f00710eb2a0a" />
 
 > [!NOTE]
 > You WILL NOT be able to save any custom settings, loadouts or load orders until you create root.
 > - Creating root is what generates the config.
 > - Without the config you cannot save settings.
->   - Placing it at the root of the drive ensures my tool only has to peek into a drive one layer deep.
->   - This allows CZT to find the config on startup and load profiles significantly faster.
->   - Simple math, but there's always one...
 
 ### 3:) Install/Set Unrar 
-- Click "Install Unrar" (this will auto set your path if it already exists on your pc)
-  - Alternative: Download from: https://www.rarlab.com/rar/unrarw64.exe
+- Click "Find or Install" (this will auto set your path if it already exists on your pc)
+- <img width="812" height="125" alt="image" src="https://github.com/user-attachments/assets/8c204fca-7849-4726-a91f-620408b130c5" />
 
 ### 4:) Retrieve and save your NEXUS API key
-- Click the Nexus Api Key button or go to <https://next.nexusmods.com/settings/api-keys>
-  <img width="822" height="47" alt="image" src="https://github.com/user-attachments/assets/b2175dc8-0950-448b-b3ab-3f93814171fc" />
+- Click the Get Key button or go to <https://next.nexusmods.com/settings/api-keys>
+  <img width="798" height="133" alt="image" src="https://github.com/user-attachments/assets/3a1525b4-631f-4179-ba07-221a24926e58" />
 
-- Scroll down to CZT Mod Manager a click 'Request API Key'.</br>
+- Scroll down until you see CZT Mod Manager and click 'Request API Key'.</br>
   - DO NOT USE YOUR PERSONAL KEY AT THE BOTTOM OF THE PAGE.
     <img width="652" height="205" alt="image" src="https://github.com/user-attachments/assets/aa364e24-e9eb-4c52-aabf-a018e954365d" />
 
