@@ -44,5 +44,5 @@
 - 🚫 Does NOT support Linux.</br>
 
 ##
-<img width="1250" height="613" alt="image" src="https://github.com/user-attachments/assets/ff4a8d15-9b01-40d1-95c2-1926446f93cb" />
-<img width="1251" height="613" alt="image" src="https://github.com/user-attachments/assets/b55ebcf0-b908-47b4-bbab-02d245ce9e20" />
+<img width="1248" height="640" alt="image" src="https://github.com/user-attachments/assets/b6c1e270-7225-4988-b6e6-025f3a1950ec" />
+
