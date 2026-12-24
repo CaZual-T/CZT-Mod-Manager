@@ -14,6 +14,6 @@
 
 🎁🎆 ^7Happy holidays! ^4Thank you ^7for using CZT Mods and I hope you had a great 2026! ~ CaZual_T^9 
 ^2The CZT Bridge extension has been updated!^9 ^7Get the latest version at ^5github.com/CaZual-T/CZT-Mod-Manager/blob/main/CZT_Extension^9
-^7Check out the ^2new theme settings^9 - ^7Go to: ^3Settings > Themes^7 (top right of the settings window) 
-^7Default ^8hotkeys have been changed!^9 ^7You can view and customize them in: ^3Settings > Hotkeys^7 (bottom left of the settings window)
+^7Check out the ^2new theme settings^9 - ^7Go to: ^3Settings > Themes^7 (top right of the settings window)^9 
+^7Default ^8hotkeys have been changed!^9 ^7You can view and customize them in: ^3Settings > Hotkeys^7 (bottom left of the settings window)^9
 ^1Report bugs to: ^5github.com/CaZual-T/CZT-Mod-Manager/issues
