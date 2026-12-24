@@ -52,7 +52,7 @@ UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now hand
 - Custom Profiles (F6) has a cleaner layout and an online play setting.
 
 ### 🔒 Security
-- Your Nexus API key no longer shows up in logs, and it's now kept in its own file. If you ever shared a crash log, get a new key from Nexus Mods.
+- Your Nexus API key is no longer stored in your config, and is now kept in its own file. If you ever shared a crash log, get a new key from Nexus Mods.
 
 ### 🛠️ Fixed
 - Schedule I: MelonLoader now loads mods linked by CZT.
