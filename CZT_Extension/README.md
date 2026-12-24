@@ -1,3 +1,3 @@
-- Download [czt_nxs_bridge.rar](https://github.com/CaZual-T/CZT-Mod-Manager/blob/main/CZT_Extension/czt_nxs_bridge.rar)
+- Download [czt_nxs_bridge.rar](https://github.com/CaZual-T/CZT-Mod-Manager/blob/main/CZT_Extension/CZT_Bridge-v1.2.1.zip)
 - Extract to a location of your choosing (recommend putting it in the CZT Mod Manager/plugins folder.)
 - Open your browser > Manage Extensions > Enable Dev Mode > Load Unpacked (select czt_nxz_bridge folder)
