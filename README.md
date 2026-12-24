@@ -11,7 +11,9 @@
 - [CZT-Mod-Manager-Github](https://github.com/CaZual-T/CZT-Mod-Manager)
 - [Patch Notes](https://github.com/CaZual-T/CZT-Mod-Manager/blob/main/patch_notes.md)
 - [NEXUS PAGE](https://www.nexusmods.com/profile/CZTMods)
-- [Discord](https://discord.com/invite/kyARuAHbS2)
+- [Chrome Webstore (for extension)](https://chromewebstore.google.com/detail/czt-bridge/mlflbngikadkfjdmhohadafadbiponak)
+
+- [Discord](https://discord.com/invite/gNPthnYMYB)
 
 ❗CZT Mod Manager is a free program. DO NOT DOWNLOAD OR PURCHASE FROM ANY OTHER SITES.</br>
 
