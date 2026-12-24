@@ -2,19 +2,39 @@
 - Published: 2026-12-24
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/v3.1.8.0
 
-- [New] CZT Bridge browser extension (beta). Download a mod with your own browser and it gets sent to CZT.
+- [New] MX Bikes support (beta)
+  - Install tracks, bikes, tyres, paints, helmets, boots, gloves, goggles, rider gear and plugins. CZT sorts each download into the right folder, and asks "Where does it go?" when it can't tell.
+  - Browse and install mods from mxb-mods.com and Nexus Mods.
+  - Put one livery or gear paint on several bikes or pieces of gear, and change it later without downloading it again.
+  - Choose a track's folder: Motocross, Supercross, Enduro, Supermoto or your own.
+  - Unlinking only removes what CZT placed. Your own mods stay.
+  - New theme: MX Bikes - Holeshot, with its own menu music.
+  - Custom profiles can use the new PiBoSo engine.
+- [New] Conflict Manager (Manage Mods toolbar, or click a badge on a mod)
+  - Finds mods that change the same game files, and tells you what is happening, how serious it is and how to fix it.
+  - Choose which mod wins, disable one, or use "Fix load order for me". Your choices are saved and can be undone.
+  - Works for Unreal games such as Ready or Not, Dying Light, Forza Horizon, Schedule I and MX Bikes.
+- [New] "Requirements/Recommendations" badge
+  - Shows when a mod's Nexus page lists mods you don't have or have disabled. Enable or download them from the Conflict Manager. Needs your Nexus API key.
+- [New] CZT Bridge browser extension (beta)
+  - Download a mod with your own browser and it gets sent to CZT, with the page it came from. If CZT is closed, it is opened for you.
   - Works with "Manual download" on Nexus Mods, plus any mod site you turn on or add.
-  - Replaces the old CZT Nexus Bridge. Remove the old one first, and start this version of CZT once before using it.
-- [New] MX Bikes: install mods from mxb-mods.com and Nexus Mods.
-  - Tracks, bikes, helmets, boots, gloves, rider gear and paints go in the right folders.
-  - Put one livery on several bikes at once, and choose which folder a track goes in.
-  - The MX Bikes theme has its own menu music.
-- [New] Update scans check mxb-mods.com mods too, and tell you which mods can't be checked.
+  - Replaces CZT Nexus Bridge. Remove the old extension first, and start this version of CZT once before you use the new one.
+- [New] New downloads window
+  - For games with their own mod site, like MX Bikes. CZT notices new mod files in your Downloads folder and asks if you want to install them. Can be turned off in Custom Settings.
+- [New] Update scans check mods from mxb-mods.com too, and tell you which mods can't be checked.
 - [New] Endorse Nexus mods with the star in Edit Mod Entry.
 - [Changed] Removed the built-in browser. Links open in your normal browser, and CZT takes up less space.
-- [Fixed] Security: logs no longer contain your Nexus API key, and it's now kept in its own file. If you ever shared a crash log, get a new key from Nexus Mods.
+- [Changed] UE4SS tab: separators between the columns of built-in UE4SS mods.
+- [Changed] Custom Settings: 'Main Menu' as home tab is now listed above 'Manage'.
+- [Fixed] Security: your Nexus API key and download keys no longer show up in logs, and CZT removes them from old crash logs. If you ever shared a crash log, please get a new key from Nexus Mods.
+- [Changed] Security: your Nexus API key now has its own file, "ZG9fbm90X3NoYXJl.txt", instead of being in czt_mm_config.json. CZT moves it for you. Never share that file.
+- [Fixed] Unreal mods with a number before _P in their file name (like Mod_5_P.pak) ignored the load order and always won.
+- [Fixed] Removing existing links for a profile now also removes linked Forza mods.
+- [Fixed] Some Nexus mods had dates and random letters in their names. Names already saved that way are cleaned up.
+- [Fixed] Nexus links written as nexusmods.com/games/<game>/mods/<id> now work.
 - [Fixed] CZT finds your Downloads folder if you moved it to another drive.
-- [Fixed] Some Nexus mods had dates and random letters in their names.
+- [Fixed] The "Resolve install choices" window now shows its row colors and follows your theme.
 
 ## CZT Mod Manager: v3.1.1.0
 
