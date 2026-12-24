@@ -16,11 +16,6 @@ UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now hand
 - Edit a mod's own config files inside CZT, and restore the originals at any time.
 - LogicMods paks and shared Lua libraries work too.
 
-### 🆕 MX Bikes (beta)
-- Install tracks, bikes, tyres, paints, helmets, boots, gloves, goggles, rider gear and plugins. CZT puts them in the right folders, and asks when it can't tell.
-- Get mods from mxb-mods.com or Nexus Mods. Update scans check both.
-- Put one livery on several bikes at once, and sort tracks into Motocross, Supercross, Enduro, Supermoto or your own folder.
-
 ### 🆕 Conflict Manager
 - Finds mods that change the same game files. It tells you what's wrong, how serious it is and how to fix it.
 - Pick which mod wins, or let CZT fix the load order for you. Everything can be undone.
@@ -34,6 +29,11 @@ UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now hand
 ### 🆕 CZT Bridge browser extension (beta)
 - Click "Manual download" on Nexus Mods and the mod goes straight to CZT. You can add other mod sites too.
 - Replaces CZT Nexus Bridge. Remove the old extension, and start this version of CZT once before you use the new one.
+
+### 🆕 MX Bikes (beta)
+- Install tracks, bikes, tyres, paints, helmets, boots, gloves, goggles, rider gear and plugins. CZT puts them in the right folders, and asks when it can't tell.
+- Get mods from mxb-mods.com or Nexus Mods. Update scans check both.
+- Put one livery on several bikes at once, and sort tracks into Motocross, Supercross, Enduro, Supermoto or your own folder.
 
 ### 🆕 Also new
 - CZT Setup: one window for your data folder, UnRAR and Nexus API key. You can also move the whole data folder to another drive.
