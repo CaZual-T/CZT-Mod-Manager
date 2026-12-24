@@ -2,8 +2,6 @@
 - Published: 2026-12-24
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.0
 
-**The biggest CZT update so far: UE4SS support, MX Bikes, a Conflict Manager, themes, a new setup and a browser extension.**
-
 ### UE4SS support (Ready or Not and other Unreal Engine games)
 UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now handles all of it for you.
 - Install, enable, disable and uninstall UE4SS mods like any other mod. No more copying files into the game folder.
