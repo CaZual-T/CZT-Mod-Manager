@@ -4,7 +4,7 @@
 
 **The biggest CZT update so far: UE4SS support, MX Bikes, a Conflict Manager, themes, a new setup and a browser extension.**
 
-### 🆕 UE4SS support (Ready or Not and other Unreal Engine games)
+### UE4SS support (Ready or Not and other Unreal Engine games)
 UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now handles all of it for you.
 - Install, enable, disable and uninstall UE4SS mods like any other mod. No more copying files into the game folder.
 - Don't have UE4SS? CZT offers to download the latest version, and always asks first.
@@ -16,26 +16,26 @@ UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now hand
 - Edit a mod's own config files inside CZT, and restore the originals at any time.
 - LogicMods paks and shared Lua libraries work too.
 
-### 🆕 Conflict Manager
+### Conflict Manager
 - Finds mods that change the same game files. It tells you what's wrong, how serious it is and how to fix it.
 - Pick which mod wins, or let CZT fix the load order for you. Everything can be undone.
 - Shows when a mod needs another mod that you don't have or have turned off.
 
-### 🆕 Themes
+### Themes
 - 9 themes, including one for every supported game series, some with their own menu music. You can also save your own.
 - CZT can switch theme, font and music by itself when you change games.
 - Gradient backgrounds, title bar color (Windows 11), more text colors, and a live preview of every change.
 
-### 🆕 CZT Bridge browser extension (beta)
+### CZT Bridge browser extension (beta)
 - Click "Manual download" on Nexus Mods and the mod goes straight to CZT. You can add other mod sites too.
 - Replaces CZT Nexus Bridge. Remove the old extension, and start this version of CZT once before you use the new one.
 
-### 🆕 MX Bikes (beta)
+### MX Bikes (beta)
 - Install tracks, bikes, tyres, paints, helmets, boots, gloves, goggles, rider gear and plugins. CZT puts them in the right folders, and asks when it can't tell.
 - Get mods from mxb-mods.com or Nexus Mods. Update scans check both.
 - Put one livery on several bikes at once, and sort tracks into Motocross, Supercross, Enduro, Supermoto or your own folder.
 
-### 🆕 Also new
+### Also new...
 - CZT Setup: one window for your data folder, UnRAR and Nexus API key. You can also move the whole data folder to another drive.
 - New launch window: launch, link or unlink your mods, and add launch arguments such as -dx12.
 - Warns you when a game was updated since you last launched it with mods.
@@ -47,14 +47,14 @@ UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now hand
 - Custom Settings: Ctrl + S saves, CZT asks before you lose unsaved changes, and there's a factory reset.
 - Ctrl + Shift + C opens CZT's crash logs.
 
-### 🔄 Changed
+### Changed
 - The built-in browser is gone. Links open in your normal browser, and CZT takes up less space.
 - Custom Profiles (F6) has a cleaner layout and an online play setting.
 
-### 🔒 Security
+### Security
 - Your Nexus API key is no longer stored in your config, and is now kept in its own file. If you ever shared a crash log, get a new key from Nexus Mods.
 
-### 🛠️ Fixed
+### Fixed
 - Schedule I: MelonLoader now loads mods linked by CZT.
 - Unreal games: load order now works properly, including for mods with names like Mod_5_P.pak.
 - Forza Horizon: load order matches the Load Order window, and original game files are backed up and restored safely.
