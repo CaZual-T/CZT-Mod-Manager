@@ -9,9 +9,10 @@
 | [Select All] | ✅ | Select or Deselect all mods for bulk actions. |
 | [check for updates] | 🔄️ | checks all mods (enabled and disabled) for updates. |
 | [Save as Loadout | 💾 | Enabled mods will be saved as a loadout |
-| [Manage Backups] | 🛡️ | select a backup to restore |
+| [conflict manager] ⚠️ | Checks for missing dependencies and conflicting mods. |
+| [Manage Backups] | 🛡️ | create, restore, and delete backupse |
 | [Browse Nexus site] | 🔎 | Directly opens the nexus website for the profile currently enabled. |
-| [Delete] | 🗑️ | create, restore, and delete backups |
+| [Delete] | 🗑️ | Delete selected mods |
 | [List View] | <img width="38" height="35" alt="image" src="https://github.com/user-attachments/assets/92e0d713-c41a-42d7-8fc8-dbe84c067940" />| mods are listed vertically |
 | [Grid View] | <img width="36" height="32" alt="image" src="https://github.com/user-attachments/assets/1a3a2381-9da9-4c10-ab2c-9b9a5c531bd8" />| mods are listed in a 2x5 sccrolable grid |
 | [Hide Disabled] | <img width="121" height="34" alt="image" src="https://github.com/user-attachments/assets/75cb1d9a-8659-44cb-a799-793fd1444d23" /> | disabled mods will be hidden from the main list. |
