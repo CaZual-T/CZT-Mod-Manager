@@ -1,5 +1,5 @@
 # Manage Mods tab - basic controls (left to right):
-<img width="1094" height="39" alt="image" src="https://github.com/user-attachments/assets/620b4def-f476-4855-aa6a-e238f9c73092" />
+<img width="1244" height="43" alt="image" src="https://github.com/user-attachments/assets/9e59050d-c4ef-41a8-9ec4-ab56cd201c91" />
 
 | Action | Type | Description |
 |---|---|---|
