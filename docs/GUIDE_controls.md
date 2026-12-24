@@ -8,11 +8,10 @@
 | [Loadouts Menu] | <img width="96" height="31" alt="image" src="https://github.com/user-attachments/assets/55a0f581-202e-48a9-95f9-41ec4fc0778e" /> | Here you can save, delete, merge, update, share and download loadouts. |
 | [Select All] | ✅ | Select or Deselect all mods for bulk actions. |
 | [check for updates] | 🔄️ | checks all mods (enabled and disabled) for updates. |
-| [Save as Loadout | 💾 | Enabled mods will be saved as a loadout | 
-| [Create Backup] | ➕ | Create a backup of mod files + loadouts + profile mod list. |
-| [Restore Backup] | 🛡️ | select a backup to restore |
+| [Save as Loadout | 💾 | Enabled mods will be saved as a loadout |
+| [Manage Backups] | 🛡️ | select a backup to restore |
 | [Browse Nexus site] | 🔎 | Directly opens the nexus website for the profile currently enabled. |
-| [Delete] | 🗑️ | delete selected mods |
+| [Delete] | 🗑️ | create, restore, and delete backups |
 | [List View] | <img width="38" height="35" alt="image" src="https://github.com/user-attachments/assets/92e0d713-c41a-42d7-8fc8-dbe84c067940" />| mods are listed vertically |
 | [Grid View] | <img width="36" height="32" alt="image" src="https://github.com/user-attachments/assets/1a3a2381-9da9-4c10-ab2c-9b9a5c531bd8" />| mods are listed in a 2x5 sccrolable grid |
 | [Hide Disabled] | <img width="121" height="34" alt="image" src="https://github.com/user-attachments/assets/75cb1d9a-8659-44cb-a799-793fd1444d23" /> | disabled mods will be hidden from the main list. |
@@ -22,23 +21,6 @@
 #
 # Global Hotkeys
     [HOTKEY CONTROLS]
-    > F2           : Open Load Order Menu.
-    > F3           : Open Plugins Menu.
-    > F5           : Re-center main window on screen.
-    > F7           : Link mods without launching game.
-    > F8           : Unlink mods without launching game
-    > F9           : Detect missing mods from a saved loadout.
-    > CTRL+O       : Open CZT root folder.
-    > Shift+H      : Show hotkey options.
-    > Shift+C      : Show current config.
-    > Shift+R      : Show resource file paths.
-    > Ctrl+Shift+L : Launch game.
-    > Ctrl+Shift+S : Launch debug console.
-#
-# Plugins
-- Place plugins in:
-  - CZT Mod Manager/plugins/>here<
-    - Press F3 to load.
+    > Check in app settings
 
-##
 🆘 Click [HERE](https://github.com/CaZual-T/CZT-Mod-Manager/blob/main/docs/FAQ-HELP.md) for FAQ </br>
