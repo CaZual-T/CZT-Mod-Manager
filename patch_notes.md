@@ -1,3 +1,21 @@
+## CZT Mod Manager: v3.1.8.0
+- Published: 2026-12-24
+- Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/v3.1.8.0
+
+- [New] CZT Bridge browser extension (beta). Download a mod with your own browser and it gets sent to CZT.
+  - Works with "Manual download" on Nexus Mods, plus any mod site you turn on or add.
+  - Replaces the old CZT Nexus Bridge. Remove the old one first, and start this version of CZT once before using it.
+- [New] MX Bikes: install mods from mxb-mods.com and Nexus Mods.
+  - Tracks, bikes, helmets, boots, gloves, rider gear and paints go in the right folders.
+  - Put one livery on several bikes at once, and choose which folder a track goes in.
+  - The MX Bikes theme has its own menu music.
+- [New] Update scans check mxb-mods.com mods too, and tell you which mods can't be checked.
+- [New] Endorse Nexus mods with the star in Edit Mod Entry.
+- [Changed] Removed the built-in browser. Links open in your normal browser, and CZT takes up less space.
+- [Fixed] Security: logs no longer contain your Nexus API key, and it's now kept in its own file. If you ever shared a crash log, get a new key from Nexus Mods.
+- [Fixed] CZT finds your Downloads folder if you moved it to another drive.
+- [Fixed] Some Nexus mods had dates and random letters in their names.
+
 ## CZT Mod Manager: v3.1.1.0
 
 - Published: 2026-12-21
