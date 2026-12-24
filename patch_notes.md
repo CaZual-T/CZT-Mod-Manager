@@ -59,7 +59,6 @@ UE4SS is a mod loader that Lua, C++ and Blueprint mods need to run. CZT now hand
 - Dying Light: profile and data file fixes.
 - "Protect enabled mods from deletion" now also covers the trash icon on each mod.
 - Mods no longer get dates, random letters or "pakchunk99" in their names. Names already saved that way are cleaned up.
-- CZT finds your Downloads folder if you moved it to another drive.
 
 ## CZT Mod Manager: v3.1.1.0
 
