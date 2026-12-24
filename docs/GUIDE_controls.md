@@ -9,7 +9,7 @@
 | [Select All] | ✅ | Select or Deselect all mods for bulk actions. |
 | [check for updates] | 🔄️ | checks all mods (enabled and disabled) for updates. |
 | [Save as Loadout | 💾 | Enabled mods will be saved as a loadout |
-| [conflict manager] ⚠️ | Checks for missing dependencies and conflicting mods. |
+| [conflict manager] | ⚠️ | Checks for missing dependencies and conflicting mods. |
 | [Manage Backups] | 🛡️ | create, restore, and delete backupse |
 | [Browse Nexus site] | 🔎 | Directly opens the nexus website for the profile currently enabled. |
 | [Delete] | 🗑️ | Delete selected mods |
