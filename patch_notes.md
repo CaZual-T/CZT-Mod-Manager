@@ -1,4 +1,4 @@
-# CZT Mod Manager: v3.1.8.0 🎄🎁❄️🎄🎁❄️🎄🎁❄️🎄
+# CZT Mod Manager: v3.1.8.0 🎄🎁🌴❄️🎄🎁🌴❄️🎄🎁🌴❄️🎄
 - Published: 2026-12-24
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.0
 
