@@ -17,4 +17,4 @@
 ^7Check out the ^2new theme settings^9 - ^7Go to: ^3Settings > Themes^7 (top right)^9 
 ^7Default ^8hotkeys have been changed!^9 ^7You can view them in: ^3Settings > Hotkeys (bottom left)^9
 ^1Report bugs to: ^5github.com/CaZual-T/CZT-Mod-Manager/issues^9
-🎁🎆 ^7Happy new year! ^4I hope you had a great 2026! ~ CaZual_T
+🎁🎆 ^7Happy new year! ^4I hope you had a great 2026! ^1~ CaZual_T ...x_x
