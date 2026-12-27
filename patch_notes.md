@@ -1,3 +1,9 @@
+# CZT Mod Manager: v3.1.8.1
+- Published: 2026-12-27
+- Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.1
+
+- Signed dlls. 
+
 # CZT Mod Manager: v3.1.8.0 🎄🎁🌴❄️🎄🎁🌴❄️🎄🎁🌴❄️🎄
 - Published: 2026-12-24
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.0
