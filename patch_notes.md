@@ -2,7 +2,8 @@
 - Published: 2026-12-27
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.1
 
-- Signed dlls. 
+- Signed dlls. (dropped AV hits from 16 to 1)
+- https://www.virustotal.com/gui/file/ce8cd13678613bc46910b20348ba1b1f6041ab3c5099f16b10f609b6b143dcf1
 
 # CZT Mod Manager: v3.1.8.0 🎄🎁🌴❄️🎄🎁🌴❄️🎄🎁🌴❄️🎄
 - Published: 2026-12-24
