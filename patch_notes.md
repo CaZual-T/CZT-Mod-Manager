@@ -2,7 +2,8 @@
 - Published: 2026-12-28
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.2
 
-- changes to conflict manager labels and descriptions.
+- changes to conflict manager
+  - labels and descriptions.
   - made it so all mods that share a file are handles in one batch instead of multiple. 
 
 # CZT Mod Manager: v3.1.8.1
