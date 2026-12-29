@@ -12,9 +12,8 @@
 // ^#RRGGBB	any colour, e.g. ^#ff8800
 // ^^	a plain ^ character
 
-^1CHECK YOUR LOAD ORDER (PRESS F3) ^3IF CERTAIN MODS STOPPED WORKING AFTER UPDATING TO v3.1.8.0+^9 
-^2The CZT browser extension has been updated!^9 ^7Go to ^5https://chromewebstore.google.com then search CZT Bridge^9
+^3v3.1.8.3-beta is now available! (optional) Enable alerts for CZT beta releases in your settings, then restart CZT.^9
+^2Official CZT browser extension: ^1Go to --> ^5https://chromewebstore.google.com ^2then search 'CZT Bridge'^9
 ^7Check out the ^2new theme settings^9 - ^7Go to: ^3Settings > Themes^7 (top right)^9 
-^7Default ^8hotkeys have been changed!^9 ^7You can view them in: ^3Settings > Hotkeys (bottom left)^9
 ^1Report bugs to: ^5github.com/CaZual-T/CZT-Mod-Manager/issues^9
 🎁🎆 ^7Happy new year! ^4I hope you had a great 2026! ^1~ CaZual_T ...x_x
