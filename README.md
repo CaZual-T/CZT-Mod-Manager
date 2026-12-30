@@ -1,7 +1,7 @@
 # Welcome to the CZT Mod Manager Homepage!
 
 ➡️ [CLICK HERE for First time install/Setup Guide](https://github.com/CaZual-T/CZT-Mod-Manager/blob/main/docs/CZT_Install_and_Setup.md) ⬅️ </br>
-- last update --> 2026.12.24 Note: Instructions may be inconsistent with the new UI.</br>
+- last update --> 2026.12.30 Note: Instructions may be inconsistent with the new UI.</br>
 
 🆘 [CLICK HERE](https://github.com/CaZual-T/CZT-Mod-Manager/blob/main/docs/FAQ-HELP.md) for FAQ/Troubleshooting.</br>
 
@@ -18,7 +18,7 @@
 ❗CZT Mod Manager is a free program. DO NOT DOWNLOAD OR PURCHASE FROM ANY OTHER SITES.</br>
 
 ### Nexus Stats: 250+ Endorsements and 15,000+ downloads (all nexus listings combined)
-- last update --> 2026.12.24 Note: Instructions may be inconsistent with the new UI.
+- last update --> 2026.12.30 Note: Instructions may be inconsistent with the new UI.
 
 # Features: 
 - ⭐ EZ Setup & Launch: Automatically locates or creates required configuration files.
