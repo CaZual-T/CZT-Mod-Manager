@@ -1,6 +1,6 @@
-# CZT Mod Manager: v3.1.8.3-beta
+# CZT Mod Manager: v3.1.8.3
 - Published: 2026-12-30
-- Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.3-beta
+- Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.3
 
 ### Fixed
 - a broken or incomplete download no longer replaces a mod that works.
