@@ -1,3 +1,32 @@
+# CZT Mod Manager: v3.1.8.3-beta
+- Published: 2026-12-30
+- Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.3-beta
+
+### Fixed
+- a broken or incomplete download no longer replaces a mod that works.
+- deleting, enabling or disabling a mod no longer affects another mod with the same file name.
+- refreshing the mod list no longer removes mods with similar names (like Skin1 and Skin2).
+- re-enabled mods go back to their own folder.
+- nexus, browser, update and loadout installs now make an automatic backup first, like manual installs. (can be disabled)
+- a damaged mod list or custom profiles file is kept, so it can be repaired.
+- a crash or full disk no longer damages user settings, custom profiles or load order.
+
+### Linking
+- linking, unlinking and Clean links were rebuilt and now clean up fully, even if CZT was closed halfway.
+- game files come back if a link fails or the game updates.
+- .dll and .asi mods link again after a game update.
+- pressing link and unlink quickly no longer mixes them up.
+- links made by other mod managers are left alone.
+
+### Installing Mods
+- removed install timer
+- fixed: a file choice was ignored when both file selection cache options were off.
+  - only one file selection cache option can be on at a time.
+- new downloads: when the browser extension knows the mod's page, you no longer have to pick it. (mainly for sites other than nexus)
+
+### Updates and security
+- CZT checks its own hash before running an update.
+
 # CZT Mod Manager: v3.1.8.2
 - Published: 2026-12-28
 - Url: https://github.com/CaZual-T/CZT-Mod-Manager/releases/tag/3.1.8.2
